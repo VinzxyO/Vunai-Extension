@@ -284,6 +284,24 @@ textarea::placeholder {
     box-shadow: 0 4px 8px rgba(79, 70, 229, 0.3);
 }
 
+.credit-footer {
+    font-size: 10px;
+    text-align: center;
+    margin-top: 12px;
+    color: var(--secondary-color);
+    opacity: 0.6;
+}
+
+.credit-footer a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.credit-footer a:hover {
+    text-decoration: underline;
+}
+
 /* Animations */
 @keyframes slideIn {
     from {

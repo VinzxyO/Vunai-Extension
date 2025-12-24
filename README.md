@@ -48,5 +48,9 @@ Ekstensi ini dibangun menggunakan **Puter.ai** sebagai backend AI.
 - **Manifest**: Extension Manifest V3.
 - **AI Backend**: [Puter.ai](https://puter.com).
 
+## 👥 Kredit
+
+Dibuat dengan ❤️ oleh **Devin** ([@VinzxyO](https://github.com/VinzxyO/)).
+
 ## 📄 Lisensi
 Proyek eksperimental untuk tujuan pembelajaran.
