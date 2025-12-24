@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Puter AI Chat</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/puter.js"></script>
+    <script src="js/popup.js" defer></script>
+</head>
+
+<body>
+    <div class="app-container">
+        <header>
+            <div class="logo-area">
+                <img src="logo.svg" alt="Vunai Logo" id="main-logo">
+                <h1>Vunai</h1>
+            </div>
+            <button id="clear-history-btn" title="Clear History" class="icon-btn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 6h18"></path>
+                    <path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"></path>
+                    <path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"></path>
+                </svg>
+            </button>
+        </header>
+
+        <div id="chat-history" class="chat-history">
+            <div class="message system-message">
+                Hello! I can help you summarize or answer questions about the current page. Click "Copy Page" to give me
+                context!
+            </div>
+        </div>
+
+        <div class="input-area">
+            <div class="context-controls">
+                <button id="copy-page-btn" class="action-btn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                        <polyline points="14 2 14 8 20 8"></polyline>
+                        <line x1="16" y1="13" x2="8" y2="13"></line>
+                        <line x1="16" y1="17" x2="8" y2="17"></line>
+                        <polyline points="10 9 9 9 8 9"></polyline>
+                    </svg>
+                    Copy Page
+                </button>
+                <span id="page-status" class="status-indicator"></span>
+            </div>
+
+            <div class="input-wrapper">
+                <textarea id="user-input" placeholder="Ask me anything..." rows="1"></textarea>
+                <button id="send-btn" class="send-btn" disabled>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="22" y1="2" x2="11" y2="13"></line>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

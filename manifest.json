@@ -1,0 +1,28 @@
+{
+    "manifest_version": 3,
+    "name": "Vunai",
+    "version": "1.0",
+    "description": "AI Chat with Copy Page capability using Puter.ai",
+    "permissions": [
+        "activeTab",
+        "scripting",
+        "storage"
+    ],
+    "icons": {
+        "16": "logo.svg",
+        "32": "logo.svg",
+        "48": "logo.svg",
+        "128": "logo.svg"
+    },
+    "action": {
+        "default_popup": "popup.html",
+        "default_icon": "logo.svg"
+    },
+    "host_permissions": [
+        "https://*/*",
+        "http://*/*"
+    ],
+    "content_security_policy": {
+        "extension_pages": "script-src 'self'; object-src 'self'"
+    }
+}
